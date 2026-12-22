@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/cobrowseio/cobrowse-sdk-ios-binary.git",
       "state" : {
-        "revision" : "e732e6d3ee83abfd1856d14acbec4461f3a1a586",
-        "version" : "3.19.7"
+        "revision" : "e3090420e1c5a241a3e2b2e69b9d6caad365039c",
+        "version" : "3.20.4"
       }
     },
     {
